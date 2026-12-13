@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+vendor/
+.DS_Store
+.vscode/
+*.zip
+*.pem
+*.log
+backup/

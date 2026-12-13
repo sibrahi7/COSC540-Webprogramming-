@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe | Assignment 5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Tic-Tac-Toe Game</h1>
+    <p>Developed by: Salma Ibrahim</p>
+    <button id="howToPlayBtn" type="button">How To Play</button>
+  </header>
+
+  <main>
+    <section id="loginSection">
+      <h2>Welcome to Tic-Tac-Toe!</h2>
+      <p>Enter your screen name to begin.</p>
+
+      <label for="screenName">Screen name:</label>
+      <input
+        type="text"
+        id="screenName"
+        placeholder="Enter your screen name"
+        maxlength="25"
+        autocomplete="off"
+      >
+
+      <button id="loginBtn" type="button">SUBMIT</button>
+      <p id="loginError" role="alert"></p>
+    </section>
+
+    <section id="gameRoom" hidden>
+      <h2 id="welcomeMessage"></h2>
+
+      <h3>Players — Playing or Waiting</h3>
+
+      <div style="max-height: 250px; overflow-y: auto;">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">X</th>
+              <th scope="col">O</th>
+            </tr>
+          </thead>
+          <tbody id="playersList"></tbody>
+        </table>
+      </div>
+
+      <h3>Idle Clients</h3>
+      <ul id="idleList"></ul>
+
+      <button id="newGameBtn" type="button">NEW-GAME</button>
+
+      <div id="symbolChoice" hidden>
+        <p>Choose your symbol:</p>
+        <button id="chooseX" type="button">X</button>
+        <button id="chooseO" type="button">O</button>
+      </div>
+
+      <p id="roomMessage" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <div id="instructions" hidden>
+    <div
+      class="instructions-content"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="instructionsTitle"
+    >
+      <button
+        id="closeInstructions"
+        type="button"
+        aria-label="Close instructions"
+      >×</button>
+
+      <h2 id="instructionsTitle">How to Play</h2>
+      <p>Sign in with a unique screen name.</p>
+      <p>Click NEW-GAME and choose X or O to wait for an opponent,
+         or click JOIN beside another player's waiting game.</p>
+      <p>X goes first. Players take turns selecting empty cells.</p>
+      <p>Get three of your symbols in a horizontal, vertical,
+         or diagonal line to win.</p>
+      <p>A draw is declared as soon as neither player can still
+         complete a winning line.</p>
+    </div>
+  </div>
+
+  <script src="client.js"></script>
+</body>
+</html>
