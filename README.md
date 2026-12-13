@@ -19,7 +19,7 @@
 - HTML, CSS, and JavaScript
 - AWS EC2 deployment
 
-[View Project](adaptiveCalendar.html)
+[View Project](lab2/)
 
 ## Assignment 4 - Multiplayer Tic-Tac-Toe
 
